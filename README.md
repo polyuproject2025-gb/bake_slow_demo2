@@ -33,12 +33,11 @@ slowbake-hk/
 - 3 頁 HTML 的 `canonical`、`og:url`、`og:image` 及 `JSON-LD`
 - `sitemap.xml` 及 `robots.txt`
 
-### 3. 接駁 Google Tag Manager (GTM) 與 GA4 `whatsapp_click` 事件
-網站已預先初始化 `window.dataLayer`，並在 3 頁 HTML 的 `<head>` 與 `<body>` 預留了 GTM 程式碼註解：
-1. 在 `index.html`、`products.html`、`about.html` 搜尋 `GTM-XXXXXXX`，填入你的 GTM Container ID 並取消註解。
-2. 在 GTM 後台建立自訂事件觸發條件（Custom Event Trigger）：
+### 3. Google Tag Manager (GTM) 與 GA4 `whatsapp_click` 事件
+網站已於 3 頁 HTML 的 `<head>` 緊接後方植入 GTM 代碼（`GTM-P85RFLL6`），並初始化 `window.dataLayer`：
+1. 在 GTM 後台建立自訂事件觸發條件（Custom Event Trigger）：
    - **事件名稱**：`whatsapp_click`
-3. 建立 **Google Analytics: GA4 事件** 代碼（Tag），事件名稱設為 `whatsapp_click`，並可選擇擷取以下 Data Layer 變數：
+2. 建立 **Google Analytics: GA4 事件** 代碼（Tag），事件名稱設為 `whatsapp_click`，並可選擇擷取以下 Data Layer 變數：
    - `whatsapp_location`（點擊位置，如 `hero_cta`、`product_card`、`floating_button`）
    - `product_name`（蛋糕名稱）
    - `product_size`（蛋糕尺寸，如 `6吋`、`8吋`）
